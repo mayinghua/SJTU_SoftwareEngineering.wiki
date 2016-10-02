@@ -13,3 +13,10 @@
 [微信公众号类型](wechat)
 
 ## Github使用
+
+Issues的功能可以做一个在线的故事看板：
+1. 可以为每个故事新建一个issue，并可以分派该issue给特定的成员（请注意右侧Assignees的设置）
+2. 还可以设置Milestone管理进度。
+3. 可以用Labels设置该issue任务完成的状态（不同颜色标签）。
+
+同一个repo可以建立多个project，必要的文档可以单独组织。
